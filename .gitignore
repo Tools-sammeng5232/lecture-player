@@ -1,0 +1,11 @@
+# build output that never belongs in the repo
+*.pdb
+*.user
+*.suo
+bin/
+obj/
+.vs/
+
+# OS noise
+Thumbs.db
+desktop.ini
